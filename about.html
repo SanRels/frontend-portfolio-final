@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обо мне</title>
+    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="interaction.css">
+    <link rel="stylesheet" href="winter.css">
+</head>
+
+<body id="top">
+
+    <a class="skip-main" href="#content">Перейти к содержанию</a><!-- about.html -->
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html"><span aria-hidden="true">МС</span> Студенческое портфолио</a>
+            <input class="menu-toggle" type="checkbox" id="menu-toggle">
+            <label class="menu-button" for="menu-toggle" aria-label="Открыть меню"><span></span></label>
+            <nav class="site-nav" aria-label="Основное меню">
+                <a href="index.html">Главная</a>
+                <a href="about.html" aria-current="page">Обо мне</a>
+                <a href="friends.html">Друзья</a>
+                <a href="hobbies.html">Увлечения</a>
+                <a href="group.html">Учебная группа</a>
+                <a href="sps.html">СПС</a>
+            </nav>
+        <p class="mast-kicker">ПОРТФОЛИО СТУДЕНТА <span> / </span> ОБО МНЕ</p>
+<h1 id="site-title">Обо мне</h1>
+        </div>
+    </header>
+
+    <div class="page-grid">
+        <aside class="side-panel left-panel">
+            <h2>На этой странице</h2>
+            <nav aria-label="Навигация по странице">
+                <a href="#bio-extra">Подробнее о моём обучении</a><a href="#biography">Биография</a> <a href="#skills">Навыки</a> <a href="#technologies">Основные технологии</a> <a href="#top">Наверх</a>
+            </nav>
+        </aside>
+        <main id="content">
+
+            <section class="workshop" aria-labelledby="bio-extra"><h2 id="bio-extra">Подробнее о моём обучении</h2>
+<button type="button" class="action" id="toggle-bio" data-toggle="yes" aria-controls="more-bio" aria-expanded="false" data-show="Показать подробности" data-hide="Скрыть подробности">Показать подробности</button><div id="more-bio" hidden><p>На занятиях я последовательно разбираю разметку HTML, оформление CSS и обработку действий на JavaScript. В этом портфолио можно увидеть, как эти три части работают вместе.</p></div></section><section>
+                <h2 id="biography">Биография</h2>
+
+                <p>
+                    Я студент 1 курса направления
+                    <strong class="highlight">«Программная инженерия»</strong>.
+                </p>
+
+                <p>
+                    Я учусь на первом курсе.
+                    Сейчас я изучаю программирование, алгоритмы
+                    и веб-разработку.
+                </p>
+
+                <hr>
+
+                <h3>Мои цели</h3>
+
+                <p>
+                    Я хочу получить хорошие знания в области
+                    программирования и научиться создавать
+                    собственные проекты.
+                </p>
+
+                <p>
+                    <em>
+                        Для меня важно не только изучать теорию,
+                        но и применять знания на практике.
+                    </em>
+                </p>
+            </section>
+            <article>
+                <h2> Интересный факт:</h2>
+                <p>Я учусь в Северо-Кавказском федеральном университете. Здесь мы изучаем основы программной инженерии.</p></article>
+            <section>
+                <h2 id="skills">Навыки</h2>
+
+                <ol class="card-grid">
+                    <li>
+                        Программирование
+                        <ul>
+                            <li>C++</li>
+                            <li>HTML</li>
+                            <li>Основы CSS</li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        Работа с Git
+                        <ul>
+                            <li>Git</li>
+                            <li>GitHub</li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        Веб-разработка
+                        <ul>
+                            <li>Создание HTML-страниц</li>
+                            <li>Работа со структурой сайта</li>
+                        </ul>
+                    </li>
+
+                    <li>Работа в Visual Studio</li>
+                    <li>Основы алгоритмов</li>
+                </ol>
+
+                <div class="profile-grid">
+                    <figure>
+                        <img src="img/study.svg" alt="Изображение в разделе обо мне" width="600" height="350">
+                    </figure>
+                    <div>
+                        <h3 id="technologies">Основные технологии</h3>
+                        <dl>
+                            <dt><strong>HTML</strong></dt>
+                            <dd>Язык разметки веб-страниц.</dd>
+                            <dt><strong>CSS</strong></dt>
+                            <dd>Язык для оформления веб-страниц.</dd>
+                            <dt><strong>C++</strong></dt>
+                            <dd>Язык программирования, изучаемый в университете.</dd>
+                        </dl>
+                        <p>Я продолжаю изучать программирование и постепенно развиваю свои навыки.</p>
+                    </div>
+                </div>
+            </section>
+
+        <section><h2>Таблица навыков</h2>
+<div class="table-wrap" role="region" aria-label="Навыки и опыт" tabindex="0">
+<table>
+<caption>Навыки и опыт</caption>
+<thead><tr>
+<th scope="col">Навык</th>
+<th scope="col">Уровень</th>
+<th scope="col">Год освоения</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">HTML</th>
+<td>Начальный</td>
+<td>2025</td>
+</tr>
+<tr>
+<th scope="row">CSS</th>
+<td>Начальный</td>
+<td>2025</td>
+</tr>
+<tr>
+<th scope="row">C++</th>
+<td>Начальный</td>
+<td>2025</td>
+</tr>
+<tr>
+<th scope="row">Git</th>
+<td>Начальный</td>
+<td>2026</td>
+</tr>
+</tbody>
+</table>
+</div></section>
+        </main>
+        <aside class="side-panel right-panel">
+            <h2>О разделе</h2>
+            <p>Учусь на направлении «Программная инженерия» и осваиваю веб-разработку.</p>
+
+        </aside>
+    </div>
+
+    <footer>
+        <p>
+            © 2026 Мой сайт
+        </p>
+    <div class="footer-tools">
+<button type="button" id="theme-toggle">Тёмная тема</button><span>Время: <time id="clock"></time></span>
+</div></footer>
+
+<script src="script.js"></script>
+</body>
+
+</html>

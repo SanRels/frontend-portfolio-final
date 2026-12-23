@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Электронная образовательная среда</title>
+    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="interaction.css">
+    <link rel="stylesheet" href="winter.css">
+</head>
+
+<body id="top">
+
+    <a class="skip-main" href="#content">Перейти к содержанию</a><!-- sps.html -->
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html"><span aria-hidden="true">МС</span> Студенческое портфолио</a>
+            <input class="menu-toggle" type="checkbox" id="menu-toggle">
+            <label class="menu-button" for="menu-toggle" aria-label="Открыть меню"><span></span></label>
+            <nav class="site-nav" aria-label="Основное меню">
+                <a href="index.html">Главная</a>
+                <a href="about.html">Обо мне</a>
+                <a href="friends.html">Друзья</a>
+                <a href="hobbies.html">Увлечения</a>
+                <a href="group.html">Учебная группа</a>
+                <a href="sps.html" aria-current="page">СПС</a>
+            </nav>
+        <p class="mast-kicker">ПОРТФОЛИО СТУДЕНТА <span> / </span> АРХИТЕКТУРА</p>
+<h1 id="site-title">Электронная образовательная среда</h1>
+        </div>
+    </header>
+
+    <div class="page-grid">
+        <aside class="side-panel left-panel">
+            <h2>На этой странице</h2>
+            <nav aria-label="Навигация по странице">
+                <a href="#architecture-view">Три вида архитектуры</a><a href="#component-list">Реестр компонентов</a><a href="#architecture">Архитектура</a>
+                <a href="#components">Компоненты</a>
+                <a href="#interfaces">Интерфейсы</a>
+                <a href="#stack">Стек и развитие</a>
+                <a href="#top">Наверх</a>
+            </nav>
+        </aside>
+        <main id="content">
+            <section class="workshop" aria-labelledby="architecture-view"><h2 id="architecture-view">Три вида архитектуры</h2>
+<p>Выберите, с какого расстояния посмотреть на систему. Стрелки показывают направление взаимодействия.</p>
+<div class="control-line">
+<button type="button" data-mode="context">Контекст</button><button type="button" data-mode="containers">Контейнеры</button><button type="button" data-mode="components">Компоненты</button>
+</div>
+<ol id="sps-diagram" aria-label="Связи системы"></ol>
+<p id="diagram-links" aria-live="polite"></p>
+<button type="button" class="action" id="toggle-infra" data-toggle="yes" aria-controls="infra" aria-expanded="false" data-show="Показать инфраструктурный слой" data-hide="Скрыть инфраструктурный слой">Показать инфраструктурный слой</button><div id="infra" hidden><p>Хранилище файлов сохраняет работы, а база данных связывает файл со студентом и заданием.</p></div></section><section class="workshop" aria-labelledby="component-list"><h2 id="component-list">Реестр компонентов</h2>
+<label for="component-filter">Тип компонента</label><select id="component-filter"><option value="all">Все компоненты</option>
+<option value="ui">Интерфейс</option>
+<option value="service">Сервис</option>
+<option value="storage">Хранилище</option></select><form class="table-filter" action="#" method="get">
+<label for="component-search">Поиск по компонентам</label><input id="component-search" type="search" name="q" placeholder="Название или назначение"><button type="submit">Найти</button><output class="training-result" aria-live="polite"></output>
+</form>
+<div class="table-wrap" role="region" aria-label="Реестр компонентов" tabindex="0">
+<table id="registry">
+<caption>Компоненты электронной образовательной среды</caption>
+<thead><tr>
+<th scope="col">Архитектурный слой</th>
+<th scope="col">Компонент</th>
+<th scope="col">Назначение</th>
+<th scope="col">Технология</th>
+</tr></thead>
+<tbody>
+<tr data-type="ui">
+<th scope="row">Представление</th>
+<th scope="row">Кабинет студента</th>
+<td>Курсы и сдача работ</td>
+<td>HTML, CSS, JavaScript</td>
+</tr>
+<tr data-type="ui">
+<th scope="row">Представление</th>
+<th scope="row">Кабинет преподавателя</th>
+<td>Проверка и оценивание</td>
+<td>HTML, CSS, JavaScript</td>
+</tr>
+<tr data-type="service">
+<th scope="row">Прикладная логика</th>
+<th scope="row">Сервис заданий</th>
+<td>Публикация и проверка сроков</td>
+<td>Node.js, REST API</td>
+</tr>
+<tr data-type="service">
+<th scope="row">Прикладная логика</th>
+<th scope="row">Сервис уведомлений</th>
+<td>Напоминания о сроках и оценках</td>
+<td>Node.js, SMTP</td>
+</tr>
+<tr data-type="storage">
+<th scope="row">Хранение данных</th>
+<th scope="row">База данных</th>
+<td>Курсы, работы, результаты</td>
+<td>PostgreSQL</td>
+</tr>
+</tbody>
+</table>
+</div></section><section class="motion-lab" aria-labelledby="motion-title"><p class="eyebrow">СПС / ОБМЕН ДАННЫМИ</p>
+<h2 id="motion-title">Путь учебной работы</h2>
+<p>Браузер передаёт файл через API. Сервер проверяет права доступа и записывает результат в хранилище.</p>
+<input id="pause-motion" type="checkbox" class="pause-check"><label for="pause-motion">Приостановить схему</label>
+<div class="flow-shell">
+<ol class="data-flow">
+<li>
+<small>01 / Клиент</small><strong>Браузер</strong>
+</li>
+<li>
+<small>02 / Логика</small><strong>Сервер API</strong>
+</li>
+<li>
+<small>03 / Данные</small><strong>Хранилище</strong>
+</li>
+</ol>
+<h3>Три состояния ответа API</h3>
+<div class="meters">
+<div class="meter ok">
+<span>Норма</span><strong>85 мс</strong><i></i>
+</div>
+<div class="meter warn">
+<span>Предупреждение</span><strong>280 мс</strong><i></i>
+</div>
+<div class="meter bad">
+<span>Тревога</span><strong>920 мс</strong><i></i>
+</div>
+</div>
+<p class="sample-note">Учебные значения: движение полосок иллюстрирует изменение отклика, а не реальные замеры.</p>
+</div></section><section>
+                <h2 id="architecture">Контекст и архитектурные слои</h2>
+                <p>Электронная образовательная среда объединяет учебные материалы, сдачу работ и выставление оценок. Студент отправляет работу, преподаватель проверяет её, администратор управляет доступом и эксплуатацией.</p>
+                <div class="card-grid">
+                    <article><h3>Представление</h3>
+<p>Веб-кабинеты показывают курсы, задания, сроки и результаты.</p></article>
+                    <article><h3>Прикладная логика</h3>
+<p>Сервер проверяет роли, сроки сдачи и переходы между состояниями работы.</p></article>
+                    <article><h3>Данные</h3>
+<p>База хранит курсы, записи о работах и оценки. Файлы хранятся отдельно.</p></article>
+                </div>
+            </section>
+            <section>
+                <h2 id="components">Ключевые компоненты</h2>
+                <div class="card-grid">
+                    <article><h3>Курсы и задания</h3>
+<p>Публикует материалы, задания и сроки для учебных групп.</p></article>
+                    <article><h3>Работы и оценки</h3>
+<p>Регистрирует попытки сдачи и сохраняет оценку и комментарий преподавателя.</p></article>
+                    <article><h3>Доступ и уведомления</h3>
+<p>Проверяет права на стороне сервера. Фоновый обработчик отправляет напоминания и сообщения об оценках.</p></article>
+                </div>
+            </section>
+            <section>
+                <h2 id="interfaces">Интерфейсы и обмен данными</h2>
+                <div class="flex-row">
+                    <article><h3>Пользовательский интерфейс</h3>
+<p>Студент загружает файл через форму. Преподаватель открывает список работ курса и публикует результаты.</p></article>
+                    <article><h3>Программные интерфейсы</h3>
+<p>Браузер обращается к REST API по HTTPS. Запрос <code>POST /api/submissions</code> передаёт идентификатор задания и файл. Сервер проверяет доступ и срок, сохраняет файл, регистрирует работу и возвращает её идентификатор.</p></article>
+                </div>
+            </section>
+            <section>
+                <h2 id="stack">Технологический стек и развитие</h2>
+                <p>Возможный стек системы включает HTML, CSS и JavaScript в браузере, Node.js на сервере, PostgreSQL для записей и объектное хранилище для файлов.</p>
+                <p>Направления развития включают единый вход через OpenID Connect, журналирование действий и повторную отправку уведомлений после временных сбоев.</p>
+            </section>
+        <section><h2>Матрица интерфейсов</h2>
+<div class="table-wrap" role="region" aria-label="Взаимодействие компонентов" tabindex="0">
+<table>
+<caption>Взаимодействие компонентов</caption>
+<thead><tr>
+<th scope="col">Источник</th>
+<th scope="col">Интерфейс</th>
+<th scope="col">Получатель</th>
+<th scope="col">Данные</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">Браузер студента</th>
+<td>HTTPS / REST API</td>
+<td>Сервис заданий</td>
+<td>Запрос и файл работы</td>
+</tr>
+<tr>
+<th scope="row">Сервис заданий</th>
+<td>SQL</td>
+<td>PostgreSQL</td>
+<td>Статус и оценка</td>
+</tr>
+<tr>
+<th scope="row">Сервис уведомлений</th>
+<td>SMTP</td>
+<td>Почтовый сервер</td>
+<td>Уведомление</td>
+</tr>
+</tbody>
+</table>
+</div></section><section><h2>Конфигурация компонента</h2>
+<form action="#" method="post">
+<fieldset>
+<legend>Параметры сбора телеметрии</legend>
+<label for="component-name">Название компонента</label><input id="component-name" name="component" type="text" minlength="2" maxlength="80" required>
+<label for="sensor-type">Источник данных</label><select id="sensor-type" name="sensor" required><option value="">Выберите датчик</option>
+<option>Время ответа API</option>
+<option>Очередь заданий</option>
+<option>Свободное место</option></select>
+<label for="poll-interval">Интервал опроса, мс</label><input id="poll-interval" name="interval" type="number" min="100" max="60000" step="100" value="1000" required>
+<label for="threshold">Порог предупреждения</label><input id="threshold" name="threshold" type="number" min="0" max="100" step="0.1" value="80" required>
+<label for="run-mode">Режим работы</label><select id="run-mode" name="mode"><option>Рабочий</option>
+<option>Тестовый</option></select>
+<label for="architecture-note">Замечание по архитектуре</label><textarea id="architecture-note" name="note" rows="3" maxlength="500"></textarea>
+<button type="submit">Сохранить параметры</button>
+</fieldset>
+<output class="training-result" aria-live="polite"></output>
+</form></section>
+<section><h2>Мониторинг телеметрии</h2>
+<div class="table-wrap" role="region" aria-label="Показатели электронной образовательной среды" tabindex="0">
+<table>
+<caption>Показатели электронной образовательной среды</caption>
+<thead><tr>
+<th scope="col">Время</th>
+<th scope="col">Компонент</th>
+<th scope="col">Значение</th>
+<th scope="col">Единица измерения</th>
+<th scope="col">Статус</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">10:00:01</th>
+<td>Время ответа API</td>
+<td>142</td>
+<td>мс</td>
+<td>Норма</td>
+</tr>
+<tr>
+<th scope="row">10:00:02</th>
+<td>Очередь заданий</td>
+<td>8</td>
+<td>запросов</td>
+<td>Норма</td>
+</tr>
+<tr>
+<th scope="row">10:00:03</th>
+<td>Использование хранилища</td>
+<td>72</td>
+<td>%</td>
+<td>Норма</td>
+</tr>
+<tr>
+<th scope="row">10:00:04</th>
+<td>Время ответа API</td>
+<td>920</td>
+<td>мс</td>
+<td class="status-alarm">Тревога</td>
+</tr>
+<tr>
+<th scope="row">10:00:05</th>
+<td>Ошибки авторизации</td>
+<td>0</td>
+<td>шт.</td>
+<td>Норма</td>
+</tr>
+</tbody>
+</table>
+</div></section><section><h2>Обратная связь по архитектуре</h2>
+<form action="#" method="post">
+<fieldset>
+<legend>Отправить замечание</legend>
+<label for="sps-name">Имя</label><input id="sps-name" name="name" type="text" required>
+<label for="sps-email">Электронная почта</label><input id="sps-email" name="email" type="email" required>
+<label for="sps-comment">Комментарий</label><textarea id="sps-comment" name="comment" rows="4" minlength="10" required></textarea>
+<label class="check-label"><input type="checkbox" required> Подтверждаю отправку сообщения</label><button type="submit">Отправить замечание</button>
+</fieldset>
+<output class="training-result" aria-live="polite"></output>
+</form></section>
+        </main>
+        <aside class="side-panel right-panel">
+            <h2>О разделе</h2>
+            <p>Учебный пример архитектуры электронной образовательной среды.</p>
+
+        </aside>
+    </div>
+
+    <footer>
+        <p>
+            © 2026 Мой сайт
+        </p>
+    <div class="footer-tools">
+<button type="button" id="theme-toggle">Тёмная тема</button><span>Время: <time id="clock"></time></span>
+</div></footer>
+
+<script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя учебная группа</title>
+    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="interaction.css">
+    <link rel="stylesheet" href="winter.css">
+</head>
+
+<body id="top">
+
+    <a class="skip-main" href="#content">Перейти к содержанию</a><!-- group.html -->
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html"><span aria-hidden="true">МС</span> Студенческое портфолио</a>
+            <input class="menu-toggle" type="checkbox" id="menu-toggle">
+            <label class="menu-button" for="menu-toggle" aria-label="Открыть меню"><span></span></label>
+            <nav class="site-nav" aria-label="Основное меню">
+                <a href="index.html">Главная</a>
+                <a href="about.html">Обо мне</a>
+                <a href="friends.html">Друзья</a>
+                <a href="hobbies.html">Увлечения</a>
+                <a href="group.html" aria-current="page">Учебная группа</a>
+                <a href="sps.html">СПС</a>
+            </nav>
+        <p class="mast-kicker">ПОРТФОЛИО СТУДЕНТА <span> / </span> ГРУППА</p>
+<h1 id="site-title">Моя учебная группа</h1>
+        </div>
+    </header>
+
+    <div class="page-grid">
+        <aside class="side-panel left-panel">
+            <h2>На этой странице</h2>
+            <nav aria-label="Навигация по странице">
+                <a href="#timetable">Учебное расписание</a><a href="#group-search">Поиск по группе</a><a href="#about-group">О группе</a> <a href="#students">Студенты</a> <a href="#Termin">Основные понятия</a> <a href="#top">Наверх</a>
+            </nav>
+        </aside>
+        <main id="content">
+
+            <section class="workshop" aria-labelledby="timetable"><h2 id="timetable">Учебное расписание</h2>
+<button type="button" class="action" id="toggle-schedule" data-toggle="yes" aria-controls="schedule" aria-expanded="false" data-show="Показать расписание" data-hide="Скрыть расписание">Показать расписание</button><div id="schedule" hidden>
+<p>Расписание из предыдущей лабораторной работы:</p>
+<div class="table-wrap" role="region" aria-label="Расписание занятий" tabindex="0">
+<table>
+<caption>Расписание учебной недели</caption>
+<thead><tr>
+<th scope="col">День</th>
+<th scope="col">Время</th>
+<th scope="col">Предмет</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="rowgroup" rowspan="2">Понедельник</th>
+<td>09:00–10:30</td>
+<td>Основы программирования</td>
+</tr>
+<tr>
+<td>10:40–12:10</td>
+<td>Математика</td>
+</tr>
+<tr>
+<th scope="rowgroup" rowspan="2">Среда</th>
+<td>09:00–10:30</td>
+<td>Введение во frontend</td>
+</tr>
+<tr>
+<td>10:40–12:10</td>
+<td>Дискретная математика</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div></section><section class="workshop" aria-labelledby="group-search"><h2 id="group-search">Поиск по группе</h2>
+<label for="student-search">Найти по имени</label><input type="search" id="student-search" placeholder="Например, Артём"><output id="student-count" aria-live="polite">Найдено: 4</output><table id="study-table">
+<thead><tr>
+<th>Имя</th>
+<th>Интерес или роль</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Алексей</td>
+<td>Спорт</td>
+</tr>
+<tr>
+<td>Максим</td>
+<td>Общение и спорт</td>
+</tr>
+<tr>
+<td>Артём</td>
+<td>Организация группы</td>
+</tr>
+<tr>
+<td>Никита</td>
+<td>Учёба</td>
+</tr>
+</tbody>
+</table></section><section>
+                <h2 id="about-group">О нашей группе</h2>
+
+                <p>
+                    Я учусь на первом курсе направления
+                    <strong class="important">«Программная инженерия»</strong>.
+                </p>
+
+                <p>
+                    Мы являемся студентами первого курса
+                    направления <a href="#Termin"><strong class="highlight">«Программная инженерия»</strong></a>.
+                    В университете мы изучаем программирование,
+                    алгоритмы и веб-разработку.
+                </p>
+
+                <hr>
+                <article>
+                    <h3>Пример работы, которая будет доступна нам в будущем</h3>
+                    <ul>
+                        <li>Разработчик.</li>
+                        <li>Архитектор ПО.</li>
+                        <li>DevOps-инженер.</li>
+                        <li>Тимлид или руководитель разработки.</li>
+                    </ul>
+                </article>
+
+                <h3>Основная информация</h3>
+
+                <ul>
+                    <li>Курс: 1</li>
+                    
+                    
+                    <li>Направление: «Программная инженерия»</li>
+                </ul>
+            </section>
+            <article>
+                <h2> Интересный факт:</h2>
+                <p>Я учусь в Северо-Кавказском федеральном университете. Здесь мы изучаем основы программной инженерии.</p></article>
+            <section>
+                <h2 id="students">Студенты нашей группы</h2>
+
+                <ul class="card-grid">
+
+                    <li>
+                        <strong>Алексей</strong>
+
+                        <ul>
+                            <li>Мой друг</li>
+                            <li>Занимается борьбой</li>
+                            <li>Любит учиться</li>
+                            <li>Любит кататься на машине</li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <strong>Максим</strong>
+
+                        <ul>
+                            <li>Спокойный и общительный</li>
+                            <li>Интересуется спортом</li>
+                            <li>Хорошо относится к одногруппникам</li>
+                            <li>Любит узнавать новое</li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <strong>Артём</strong>
+
+                        <ul>
+                            <li>Староста группы</li>
+                            <li>Ответственный</li>
+                            <li>Помогает организовывать учебные вопросы</li>
+                            <li>Общается с преподавателями по вопросам группы</li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <strong>Никита</strong>
+
+                        <ul>
+                            <li>Общительный и дружелюбный</li>
+                            <li>Интересуется программированием</li>
+                            <li>Любит узнавать новое</li>
+                            <li>Помогает одногруппникам</li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </section>
+
+            <section>
+                <hr>
+                <h2>Учебные направления</h2>
+
+                <ol>
+                    <li>
+                        Программирование
+                        <ul>
+                            <li>Изучение языков программирования</li>
+                            <li>Создание программ</li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        Алгоритмы
+                        <ul>
+                            <li>Изучение алгоритмов</li>
+                            <li>Решение задач</li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        Веб-разработка
+                        <ul>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                    </li>
+
+                    <li>Изучение новых технологий</li>
+                </ol>
+            </section>
+
+            <section>
+                <h2 id="Termin">Основные понятия</h2>
+
+                <dl>
+                    <dt><strong>Программная инженерия</strong></dt>
+                    <dd>
+                        Направление подготовки, связанное с разработкой
+                        и сопровождением программного обеспечения.
+                    </dd>
+
+                    <dt><strong>Программирование</strong></dt>
+                    <dd>
+                        Процесс создания компьютерных программ
+                        с использованием языков программирования.
+                    </dd>
+
+                    <dt><strong>Лабораторная работа</strong></dt>
+                    <dd>
+                        Практическое задание для закрепления
+                        полученных знаний.
+                    </dd>
+                </dl>
+
+                <p>
+                    <em>
+                        Учёба в группе помогает обмениваться знаниями
+                        и опытом.
+                    </em>
+                    <br>
+                    Вместе мы выполняем учебные задания и развиваем
+                    профессиональные навыки.
+                </p>
+            </section>
+
+        <section><h2>Регистрация студента</h2>
+<form action="#" method="post" enctype="multipart/form-data">
+<fieldset>
+<legend>Личные данные</legend>
+<div class="form-grid">
+<div>
+<label for="first-name">Имя</label><input id="first-name" name="first_name" type="text" autocomplete="given-name" minlength="2" maxlength="40" required>
+</div>
+<div>
+<label for="last-name">Фамилия</label><input id="last-name" name="last_name" type="text" autocomplete="family-name" minlength="2" maxlength="60" required>
+</div>
+<div>
+<label for="birth-date">Дата рождения</label><input id="birth-date" name="birth_date" type="date" required>
+</div>
+<div>
+<label for="country">Страна</label><select id="country" name="country" required><option value="">Выберите страну</option>
+<option value="ru">Россия</option>
+<option value="by">Беларусь</option>
+<option value="kz">Казахстан</option></select>
+</div>
+</div>
+<fieldset>
+<legend>Пол</legend>
+<label class="check-label"><input type="radio" name="gender" value="female" required> Женский</label><label class="check-label"><input type="radio" name="gender" value="male"> Мужской</label>
+</fieldset>
+<label for="password">Пароль</label><input id="password" name="password" type="password" minlength="8" autocomplete="new-password" required>
+<label for="confirm-password">Повторите пароль</label><input id="confirm-password" name="password_confirmation" type="password" minlength="8" autocomplete="new-password" required>
+<label for="photo">Фотография</label><input id="photo" name="photo" type="file" accept="image/*">
+<label class="check-label"><input type="checkbox" name="agreement" required> Согласен с правилами регистрации</label>
+<button type="submit">Зарегистрироваться</button>
+</fieldset>
+<output class="training-result" aria-live="polite"></output>
+</form></section>
+        </main>
+        <aside class="side-panel right-panel">
+            <h2>О разделе</h2>
+            <p>«Программная инженерия», первый курс.</p>
+            <p>Мой университет:</p>
+                <a href="https://el.ncfu.ru/">ФГАОУ ВО "Северо-Кавказский Федеральный Университет"</a>
+        </aside>
+    </div>
+
+    <footer>
+        <p>
+            © 2026 Мой сайт
+        </p>
+    <div class="footer-tools">
+<button type="button" id="theme-toggle">Тёмная тема</button><span>Время: <time id="clock"></time></span>
+</div></footer>
+
+<script>
+const password = document.querySelector("#password");
+const confirmation = document.querySelector("#confirm-password");
+function validatePasswordMatch() {
+    confirmation.setCustomValidity(
+        confirmation.value === password.value ? "" : "Пароли должны совпадать."
+    );
+}
+password.addEventListener("input", validatePasswordMatch);
+confirmation.addEventListener("input", validatePasswordMatch);
+</script>
+<script src="script.js"></script>
+</body>
+
+</html>

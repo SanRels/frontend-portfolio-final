@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sanrels.github.io/frontend-portfolio-final/sitemap.xml

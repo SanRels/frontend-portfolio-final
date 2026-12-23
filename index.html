@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой сайт</title>
+    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="interaction.css">
+    <link rel="stylesheet" href="winter.css">
+</head>
+
+<body id="top">
+
+    <a class="skip-main" href="#content">Перейти к содержанию</a><!-- index.html -->
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html"><span aria-hidden="true">МС</span> Студенческое портфолио</a>
+            <input class="menu-toggle" type="checkbox" id="menu-toggle">
+            <label class="menu-button" for="menu-toggle" aria-label="Открыть меню"><span></span></label>
+            <nav class="site-nav" aria-label="Основное меню">
+                <a href="index.html" aria-current="page">Главная</a>
+                <a href="about.html">Обо мне</a>
+                <a href="friends.html">Друзья</a>
+                <a href="hobbies.html">Увлечения</a>
+                <a href="group.html">Учебная группа</a>
+                <a href="sps.html">СПС</a>
+            </nav>
+        <p class="mast-kicker">ПОРТФОЛИО СТУДЕНТА <span> / </span> НАЧАЛО</p>
+<h1 id="site-title">Моё студенческое портфолио</h1>
+        </div>
+    </header>
+
+    <div class="page-grid">
+        <aside class="side-panel left-panel">
+            <h2>На этой странице</h2>
+            <nav aria-label="Навигация по странице">
+                <a href="#hello">Знакомство</a><a href="#feedback-title">Обратная связь</a><a href="#welcome">Приветствие</a> <a href="#about-me">Обо мне</a> <a href="#top">Наверх</a>
+            </nav>
+        </aside>
+        <main id="content">
+
+            <section class="workshop winter-welcome" aria-labelledby="hello">
+<div class="welcome-copy">
+<p class="winter-label">СКФУ · Программная инженерия</p>
+<h2 id="hello">Привет!</h2>
+<p>Учусь на первом курсе. Здесь мои учебные работы, увлечения и небольшой пример системы, которая помогает сдавать задания онлайн.</p>
+<button id="greet-button" class="action" type="button">Показать приветствие</button>
+<a class="winter-link" href="#sections">К разделам <span aria-hidden="true">→</span></a>
+</div>
+<aside class="winter-card" aria-label="Новогоднее поздравление"><div class="winter-tree" aria-hidden="true"><span></span></div><div><h3>С Новым годом!</h3><p>Пусть в новом году будет больше удачных проектов.</p></div></aside>
+<dialog id="greeting" aria-labelledby="modal-title"><h2 id="modal-title">Рад вас видеть!</h2>
+<p>На сайте я собрал свои интересы, учебные заметки и примеры работ.</p>
+<button class="action" id="close-greeting" type="button">Закрыть</button></dialog></section>
+        <div class="flex-row">
+                <section class="home-intro">
+                    <h2 id="welcome">Добро пожаловать</h2>
+
+                    <p>
+                        Здесь вы узнаете обо мне, моих друзьях,<br>
+                        увлечениях и моей учебной группе.
+                    </p>
+                </section>
+                <section>
+                    <h2>Учёба</h2>
+                    <p>Первый курс, «Программная инженерия».</p>
+                    <a href="group.html">Подробнее о группе</a>
+                </section>
+            </div>
+
+            <section>
+                <h2 id="sections">Основные разделы</h2>
+
+                <ul class="card-grid link-cards">
+                    <li><a href="about.html">Обо мне</a></li>
+                    <li><a href="friends.html">Друзья</a></li>
+                    <li><a href="hobbies.html">Увлечения</a></li>
+                    <li><a href="group.html">Учебная группа</a></li>
+                    <li><a href="sps.html">СПС</a></li>
+                </ul>
+
+            </section>
+
+<section aria-labelledby="feedback-title" class="workshop">
+<h2 id="feedback-title">Обратная связь</h2>
+<form action="#" method="post" id="feedback-form" novalidate="novalidate">
+<fieldset>
+<legend>Напишите сообщение</legend>
+<label for="contact-name">Имя</label><input id="contact-name" name="name" type="text" minlength="2" maxlength="60" autocomplete="name" required aria-describedby="contact-name-error">
+<small class="error" id="contact-name-error" aria-live="polite"></small><label for="contact-email">Электронная почта</label><input id="contact-email" name="email" type="email" autocomplete="email" required aria-describedby="contact-email-error">
+<small class="error" id="contact-email-error" aria-live="polite"></small><label for="contact-subject">Тема</label><input id="contact-subject" name="subject" type="text" maxlength="100" required aria-describedby="contact-subject-error">
+<small class="error" id="contact-subject-error" aria-live="polite"></small><label for="contact-message">Сообщение</label><textarea id="contact-message" name="message" rows="4" minlength="10" maxlength="1000" required aria-describedby="contact-message-error"></textarea>
+<small class="error" id="contact-message-error" aria-live="polite"></small><label class="check-label"><input type="checkbox" name="consent" required id="contact-consent" aria-describedby="contact-consent-error"> Согласен на обработку сообщения</label>
+<small class="error" id="contact-consent-error" aria-live="polite"></small><button type="submit">Проверить форму</button>
+</fieldset>
+<output class="training-result" aria-live="polite" id="feedback-result"></output>
+</form></section>
+            <section>
+                <h2 id="about-me">Немного обо мне</h2>
+
+                <p>
+                    Я студент 1 курса направления
+                    <strong class="highlight">«Программная инженерия»</strong>.
+                </p>
+
+                <h3>Мои основные интересы</h3>
+
+                <ul>
+                    <li>
+                        Программирование
+                        <ul>
+                            <li>Изучение C++</li>
+                            <li>Изучение HTML</li>
+                            <li>Разработка веб-сайтов</li>
+                        </ul>
+                    </li>
+
+                    <li>Учёба</li>
+                    <li>Саморазвитие</li>
+                </ul>
+
+                <blockquote>
+                    <p>Я стараюсь постоянно получать новые знания
+                        и применять их на практике.</p>
+                </blockquote>
+            </section>
+            <article>
+                <h2> Интересный факт:</h2>
+                <p>Я учусь в Северо-Кавказском федеральном университете. Здесь мы изучаем основы программной инженерии.</p></article>
+        <section aria-labelledby="subscribe-title">
+<h2 id="subscribe-title">Подписка на новости</h2>
+<form action="#" method="post">
+<fieldset>
+<legend>Получать новости сайта</legend>
+<label for="news-email">Электронная почта</label>
+<input type="email" id="news-email" name="email" autocomplete="email" placeholder="name@example.com" required>
+<button type="submit">Подписаться</button>
+</fieldset>
+<output class="training-result" aria-live="polite"></output>
+</form></section>
+</main>
+        <aside class="side-panel right-panel">
+            <h2>О разделе</h2>
+            <p>На сайте собраны сведения обо мне, моих интересах и учёбе.</p>
+            <p>Мой университет:</p>
+                <a href="https://el.ncfu.ru/">ФГАОУ ВО "Северо-Кавказский Федеральный Университет"</a>
+        </aside>
+    </div>
+
+    <footer>
+        <p>
+            © 2026 Мой сайт
+        </p>
+    <div class="footer-tools">
+<button type="button" id="theme-toggle">Тёмная тема</button><span>Время: <time id="clock"></time></span>
+</div></footer>
+
+<script src="script.js"></script>
+</body>
+
+</html>
